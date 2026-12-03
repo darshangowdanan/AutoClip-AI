@@ -156,13 +156,13 @@ AutoClip-AI/
 ## Screenshots
 
 ### Project Interface / Execution
-![Project Execution](screenshots/screenshot1.png)
+![Project Execution](screenshots/Screenshot1.png)
 
 ### Generated Video Highlights
-![Project Execution](screenshots/screenshot2.png)
+![Project Execution](screenshots/Screenshot1.png)
 
 ### Caption Generation
-![Project Execution](screenshots/screenshot3.png)
+![Project Execution](screenshots/Screenshot1.png)
 
 
 The `clips.json` file contains information about generated clips, including:
